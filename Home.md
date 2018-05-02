@@ -7,3 +7,7 @@ In this web app, I used Nodejs, Twitter Bootstrap, MongoDB, Express, API.
 It is a simple version of a restaurant website.
 
 Some screenshots:
+![First](https://github.com/trangngd/DeployToAzure/blob/master/capp.jpg)
+![Second](https://github.com/trangngd/DeployToAzure/blob/master/cap5.JPG)
+![Third](https://github.com/trangngd/DeployToAzure/blob/master/cap6.JPG)
+![Last](https://github.com/trangngd/DeployToAzure/blob/master/cap.JPG)
